@@ -1,6 +1,4 @@
-# Welcome to the Developer-Guide wiki!
-
-## Comandos Github
+# Comandos Github
 ***Pegar branch do servidor***
     
     git checkout --track origin/nome_da_branch
